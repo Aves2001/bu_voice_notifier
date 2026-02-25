@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.pyc
+voices/
+ffmpeg_local/
+allowed.json
+*.prepared.wav
+bot.log

@@ -1,0 +1,5 @@
+pytelegrambotapi
+pydub
+pygame
+python-dotenv
+imageio-ffmpeg
